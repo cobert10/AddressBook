@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: addressbook
+Version: 0.1.0
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: sqlalchemy
+Requires-Dist: python-dotenv
+Requires-Dist: geopy
+Requires-Dist: pydantic
+Requires-Dist: pydantic-settings
+Dynamic: requires-dist
